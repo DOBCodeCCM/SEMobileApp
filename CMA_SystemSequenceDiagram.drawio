@@ -1,0 +1,546 @@
+<mxfile host="app.diagrams.net" pages="11">
+  <diagram id="ssd-01" name="01 Moderate Chat Message">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="535" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Moderate Chat Message&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Game Server" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="authenticateRequest(givenKey)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="isAuthenticated" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message2" value="receiveMessage(message)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="335" as="sourcePoint" />
+            <mxPoint x="650" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message3" value="moderationResult" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="400" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-02" name="02 Submit Player Report">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="535" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Submit Player Report&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Game Server" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="authenticateRequest(givenKey)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="isAuthenticated" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message2" value="receiveReport(report)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="335" as="sourcePoint" />
+            <mxPoint x="650" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message3" value="reportSubmitted" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="400" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-03" name="03 Check Block List">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="535" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Check Block List&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Game Server" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="authenticateRequest(givenKey)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="isAuthenticated" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message2" value="checkBlockList(senderPlayerID, recipientPlayerID)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="335" as="sourcePoint" />
+            <mxPoint x="650" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message3" value="isBlocked" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="400" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-04" name="04 Generate AI Recommendation">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="480" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Generate AI Recommendation&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Moderator" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="requestRecommendation(report)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="suggestedAction" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-05" name="05 Filter Message">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="535" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Filter Message&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Game Server" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="authenticateRequest(givenKey)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="isAuthenticated" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message2" value="receiveFilterRequest(message)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="335" as="sourcePoint" />
+            <mxPoint x="650" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message3" value="isFlagged" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="400" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-06" name="06 Authenticate API">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="480" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Authenticate API&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Game Server" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="authenticateRequest(givenKey)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="isAuthenticated" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-07" name="07 View Moderation Dashboard">
+    <mxGraphModel dx="1241" dy="717" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="780" pageHeight="480" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;" value="&lt;b&gt;View Moderation Dashboard&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="740" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;" value="Moderator" vertex="1">
+          <mxGeometry height="65" width="40" x="110" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="270" x="515" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;" value="viewDashboard()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;" value="dashboard view&lt;br&gt;(flaggedMessages, pendingReports)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-08" name="08 Review Player Report">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="535" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Review Player Report&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Moderator" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="reviewReport(reportID)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="report review view (report, suggestedAction)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message2" value="updateSelectedReportStatus(newStatus)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="335" as="sourcePoint" />
+            <mxPoint x="650" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message3" value="updated report view (selectedReport)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="400" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-09" name="09 Take Moderation Action">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1140" pageHeight="535" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Take Moderation Action&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="1100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Moderator" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="100" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="actor1" value="Game Server" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="1000" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="435" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="160" as="sourcePoint" />
+            <mxPoint x="120" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="135" as="sourcePoint" />
+            <mxPoint x="570" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline2" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="160" as="sourcePoint" />
+            <mxPoint x="1020" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="takeModerationAction(playerID, action)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="205" as="sourcePoint" />
+            <mxPoint x="570" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="moderation action command (playerID, action)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="270" as="sourcePoint" />
+            <mxPoint x="1020" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message2" value="actionSucceeded" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="335" as="sourcePoint" />
+            <mxPoint x="570" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message3" value="moderation action confirmation" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="400" as="sourcePoint" />
+            <mxPoint x="120" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-10" name="10 Manage Filter Rules">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="535" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Manage Filter Rules&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Moderator" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="manageFilterRules()" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="filter rules view (filterRules)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message2" value="editFilterRule(rule, bannedText, filterEnabled)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="335" as="sourcePoint" />
+            <mxPoint x="650" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message3" value="updated filter rules view" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="400" as="sourcePoint" />
+            <mxPoint x="130" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd-11" name="11 Configure API Integration">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="780" pageHeight="480" html="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Configure API Integration&lt;/b&gt;" vertex="1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;">
+          <mxGeometry x="20" y="15" width="740" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor0" value="Game Developer" vertex="1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;fontSize=14;">
+          <mxGeometry x="110" y="70" width="40" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="&lt;b&gt;:Chat Moderation Application&lt;/b&gt;" vertex="1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=14;">
+          <mxGeometry x="515" y="80" width="270" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline0" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="160" as="sourcePoint" />
+            <mxPoint x="130" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifeline1" value="" edge="1" parent="1" style="html=1;edgeStyle=none;endArrow=none;startArrow=none;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="135" as="sourcePoint" />
+            <mxPoint x="650" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message0" value="configureIntegration(gameName, apiKey)" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="205" as="sourcePoint" />
+            <mxPoint x="650" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message1" value="configuration saved" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;labelBackgroundColor=default;fontSize=14;verticalAlign=bottom;endArrow=open;endFill=0;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="270" as="sourcePoint" />
+            <mxPoint x="130" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
