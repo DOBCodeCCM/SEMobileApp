@@ -24,11 +24,11 @@ This is CMP-280 Software Engineering Project at the County College of Morris
 - `CMA_DesignSequenceDiagram.drawio.pdf` - Editable draw.io Design Sequence Diagram
 - `CMA_DetailedDescriptionFinal.xlsx` - Detailed Description Excel
 - `CMA_ProjectScheduleFinal.pod` - Project Schedule LibreOffice
-- `CMA_Pseudocode.docx`
-- `CMA_SysReq_ClassDiagram.drawio.png`
-- `CMA_SystemSequenceDiagram.drawio`
-- `CMA_SystemSequenceDiagram.drawio.pdf`
-- `CMA_UseCaseDiagram.drawio.png`
+- `CMA_Pseudocode.docx` - Pseudocode for the Project
+- `CMA_SysReq_ClassDiagram.drawio.png` - System Requirement Class Diagram
+- `CMA_SystemSequenceDiagram.drawio` - System Sequence Diagram
+- `CMA_SystemSequenceDiagram.drawio.pdf` - System Sequence Diagram PDF
+- `CMA_UseCaseDiagram.drawio.png` - Use Case Diagram PNG
 - `ChatModSchedule.pod` - Project Scehdule ProjectLibre
 - `ChatModSchedule.xml` - Project Scehdule ProjectLibre
 - `ProjectUpdate.xlsb.xlsx` - Use Case Diagram Detailed ProjectLibre
