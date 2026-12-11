@@ -41,8 +41,3 @@ This is CMP-280 Software Engineering Project at the County College of Morris
 Documentation for the ChatWatch project is available [here](https://chatwatch.com/docs).
 
 #### This is a demonstration project for designing software as part of a course. It should not be used or referenced for real world usage.
-
-```[cite: 1]
-
-If you want to include the full filename for `Software Project Plan Outline (T5_ Triple Threa...` or add any subfolders if any of those entries are directories, let me know and I'll update it!
-```
