@@ -15,8 +15,34 @@ This is CMP-280 Software Engineering Project at the County College of Morris
 - AI recommended actions
 - Block/Ignore list
 
+## Directory
+
+- `CMAContextDiagUpdate.drawio.png` - System Context Diagram PNG
+- `CMA_DesignClassDiagram.drawio` - Editable draw.io Design Class Diagram
+- `CMA_DesignClassDiagram.drawio.png` - Design Class Diagram PNG
+- `CMA_DesignSequenceDiagram.drawio` - Design Sequence Diagram PNG
+- `CMA_DesignSequenceDiagram.drawio.pdf` - Editable draw.io Design Sequence Diagram
+- `CMA_DetailedDescriptionFinal.xlsx` - Detailed Description Excel
+- `CMA_ProjectScheduleFinal.pod` - Project Schedule LibreOffice
+- `CMA_Pseudocode.docx`
+- `CMA_SysReq_ClassDiagram.drawio.png`
+- `CMA_SystemSequenceDiagram.drawio`
+- `CMA_SystemSequenceDiagram.drawio.pdf`
+- `CMA_UseCaseDiagram.drawio.png`
+- `ChatModSchedule.pod` - Project Scehdule ProjectLibre
+- `ChatModSchedule.xml` - Project Scehdule ProjectLibre
+- `ProjectUpdate.xlsb.xlsx` - Use Case Diagram Detailed ProjectLibre
+- `README.md`
+- `Software Project Plan Outline (T5_ Triple Threa...` - Project Plan
+- `System Requirements Document.pdf` - System Requirements Document
+
 ## Developer Documentation
 
 Documentation for the ChatWatch project is available [here](https://chatwatch.com/docs).
 
 #### This is a demonstration project for designing software as part of a course. It should not be used or referenced for real world usage.
+
+```[cite: 1]
+
+If you want to include the full filename for `Software Project Plan Outline (T5_ Triple Threa...` or add any subfolders if any of those entries are directories, let me know and I'll update it!
+```
