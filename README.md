@@ -33,7 +33,7 @@ This is CMP-280 Software Engineering Project at the County College of Morris
 - `ChatModSchedule.xml` - Project Scehdule ProjectLibre
 - `ProjectUpdate.xlsb.xlsx` - Use Case Diagram Detailed ProjectLibre
 - `README.md`
-- `Software Project Plan Outline (T5_ Triple Threa...` - Project Plan
+- `CMA_Software Project Plan Outline.pdf` - Project Plan
 - `CMA_SystemRequirementsDocument.pdf` - System Requirements Document
 
 ## Developer Documentation
