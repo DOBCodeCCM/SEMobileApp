@@ -35,6 +35,7 @@ This is CMP-280 Software Engineering Project at the County College of Morris
 - `README.md`
 - `CMA_Software Project Plan Outline.pdf` - Project Plan
 - `CMA_SystemRequirementsDocument.pdf` - System Requirements Document
+- `CMA_SystemDesignDocument.pdf` - System Design Document
 
 ## Developer Documentation
 
