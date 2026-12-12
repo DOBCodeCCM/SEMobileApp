@@ -34,7 +34,7 @@ This is CMP-280 Software Engineering Project at the County College of Morris
 - `ProjectUpdate.xlsb.xlsx` - Use Case Diagram Detailed ProjectLibre
 - `README.md`
 - `Software Project Plan Outline (T5_ Triple Threa...` - Project Plan
-- `System Requirements Document.pdf` - System Requirements Document
+- `CMA_SystemRequirementsDocument.pdf` - System Requirements Document
 
 ## Developer Documentation
 
