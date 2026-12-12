@@ -29,9 +29,6 @@ This is CMP-280 Software Engineering Project at the County College of Morris
 - `CMA_SystemSequenceDiagram.drawio` - System Sequence Diagram
 - `CMA_SystemSequenceDiagram.drawio.pdf` - System Sequence Diagram PDF
 - `CMA_UseCaseDiagram.drawio.png` - Use Case Diagram PNG
-- `ChatModSchedule.pod` - Project Scehdule ProjectLibre
-- `ChatModSchedule.xml` - Project Scehdule ProjectLibre
-- `ProjectUpdate.xlsb.xlsx` - Use Case Diagram Detailed ProjectLibre
 - `README.md`
 - `CMA_Software Project Plan Outline.pdf` - Project Plan
 - `CMA_SystemRequirementsDocument.pdf` - System Requirements Document
